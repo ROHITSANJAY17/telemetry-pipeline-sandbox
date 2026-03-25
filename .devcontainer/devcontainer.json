@@ -1,0 +1,18 @@
+{
+    "name": "Autonomy & Flight Test Environment",
+    "image": "mcr.microsoft.com/devcontainers/universal:2-linux",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "python.defaultInterpreterPath": "/usr/local/bin/python"
+            },
+            "extensions": [
+                "ms-python.python",
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools",
+                "mechatroner.rainbow-csv"
+            ]
+        }
+    },
+    "postCreateCommand": "pip install numpy pandas matplotlib"
+}
